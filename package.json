@@ -1,0 +1,24 @@
+{
+  "name": "@elnemer/devtool-ts-env-secret-auditor",
+  "version": "1.0.0",
+  "description": "DotEnv Validator & Secret Leak Detector for Node.js",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "devtool-ts-env-secret-auditor": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs",
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "typescript",
+    "devtools",
+    "devtool-ts-env-secret-auditor"
+  ],
+  "author": "Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>",
+  "license": "MIT"
+}
